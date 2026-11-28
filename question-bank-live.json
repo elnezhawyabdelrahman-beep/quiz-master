@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "revision": 1795864367353,
+  "revision": 1795896675436,
   "categories": [],
   "deletedCategoryIds": [],
   "categoryOverrides": {},
   "questions": [
+    {
+      "id": "custom_mx0uiey2_t2wug",
+      "cat": "language",
+      "text": "اسمك ايه",
+      "opts": [
+        "١",
+        "٢",
+        "٣",
+        "٤"
+      ],
+      "correct": 0,
+      "difficulty": "easy",
+      "source": "",
+      "explain": ""
+    },
     {
       "id": "custom_mx0b8hzz_e0kow",
       "cat": "nature",
